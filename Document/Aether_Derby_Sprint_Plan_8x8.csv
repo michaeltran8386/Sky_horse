@@ -1,0 +1,83 @@
+🐎 AETHER DERBY – KẾ HOẠCH QUẢN LÝ DỰ ÁN THEO SPRINT (2 TUẦN / SPRINT),,,,,,
+,,,,,,
+Tên dự án,Aether Derby: Mythic Ranch & Drag Racing,,Tech Stack,"Godot 4 (.NET), C#, Aseprite",,
+Nền tảng,Game Offline Windows Desktop (.exe tải về trên itch.io),,Chiến lược Art,Ngựa gốc (Base Horse) tách layer phát triển ngoại hình,,
+Tổng thời gian,12 tuần (6 Sprints × 2 tuần),,Tài liệu gốc,horse_city_gdd.md,,
+,,,,,,
+👥 PHÂN CÔNG VAI TRÒ THÀNH VIÊN,,,,,,
+Thành viên,Mảng chính (Sprint 1+),Trách nhiệm xuyên suốt dự án,,,Công cụ chính,
+michael,Giao diện game (UI/UX),"Thiết kế UI/UX, HUD Nông trại & Đường đua, Menu, Sổ tay sưu tầm, Tutorial & Trang phát hành itch.io.",,,"Aseprite, Godot Control Nodes",
+fat,Thiết kế lai tạo & Art Ngựa,"Base Horse modular layers, 4 cấp tiến hóa, 36 giống ma trận 8x8, thuật toán lai tạo & cân bằng chỉ số/kinh tế.",,,"Aseprite, Godot 4 C# / JSON",
+okeko,Thiết kế gameplay & Build,"Core Loop, Nông trại/Chuồng trại, Đường đua Drag 1600m (4 làn 2v2), AI, Skills, Clinic, Save/Load & Export .exe.",,,"Godot 4 (.NET), C#, Windows Export",
+,,,,,,
+"🗺️ LỘ TRÌNH 6 SPRINT (TỰ ĐỘNG CẬP NHẬT TIẾN ĐỘ TỪ SHEET ""Chi Tiết Task"")",,,,,,
+Sprint,Thời gian,Tên Sprint,Mục tiêu chính,Milestone / Bàn giao,Số Task,Tiến độ (%)
+Sprint 1,Tuần 1 – 2,"Nền Tảng, Kiến Trúc & Prototype","Chốt UI Flow, Base Horse modular, dữ liệu 8x8 (36 giống), Prototype đua 1 làn & test Export Windows (.exe).",Bản build .exe chạy thử (Draft trên itch.io),9,0
+Sprint 2,Tuần 3 – 4,"Nông Trại, Chuồng Trại & Tiến Hóa","Xây chuồng sinh Vàng offline, trồng 5 cây lương thực, cho ăn & tiến hóa 4 cấp (4 hệ đầu).",Chơi được trọn vòng lặp Nông trại,6,0
+Sprint 3,Tuần 5 – 6,Đua Drag 1600m (4 Làn 2v2) & Đi Ải,"Hoàn thiện đường đua 4 làn, AI đồng đội/đối thủ, chấm 3 sao, 10 ải Campaign & đủ 8 hệ.",PLAYABLE MVP (Nuôi + Đua 2v2),7,0
+Sprint 4,Tuần 7 – 8,Lai Tạo Đầy Đủ & Kỹ Năng Đua,"Hoàn thiện 36 giống ma trận 8x8, Đồi Lai Tạo, Trại Ấp, Sổ tay sưu tầm & Skill Passive/Active/Ult.",Feature-complete Core Mechanics,6,0
+Sprint 5,Tuần 9 – 10,"Chăm Bệnh Clinic, Thảo Dược & Daily","Hệ thống 5 loại bệnh, mini-care, trồng thảo dược chế thuốc, Điểm danh 7/28 ngày & Derby ngày.",Content-complete Beta,8,0
+Sprint 6,Tuần 11 – 12,"Polish, Âm Thanh & Phát Hành Itch.io","Tutorial, âm thanh BGM/SFX, cân bằng kinh tế, đóng gói .exe (.zip) sạch & phát hành lên itch.io.",RELEASE v1.0 (.exe) trên itch.io,6,0
+TỔNG CỘNG TOÀN DỰ ÁN,,,,,42,0
+ID,Sprint,Tuần,Phụ trách,Mảng công việc,Tên Task,Mô tả chi tiết / Deliverable,Ưu tiên,Ước lượng (Ngày),Trạng thái,Ghi chú
+S1-01,Sprint 1,Tuần 1-2,michael,Giao diện game,Wireframe & UI Flow tổng thể,Thiết kế sơ đồ luồng màn hình: Main Menu -> Nông trại -> Chuồng/Ngựa -> Đồi Lai Tạo -> Đường đua 1600m.,P0,2,Chưa bắt đầu,Chốt sớm với okeko & fat
+S1-02,Sprint 1,Tuần 1-2,michael,Giao diện game,Bộ UI Pixel Art cơ bản (Aseprite),"Vẽ bộ nút bấm, khung panel, thanh progress, icon Vàng/Food/EXP/Stamina đồng bộ phong cách.",P0,3,Chưa bắt đầu,Xuất 9-slice cho Godot
+S1-03,Sprint 1,Tuần 1-2,michael,Giao diện game,Dựng Scene Main Menu & HUD Nông trại,"Dựng Control nodes trong Godot: Main Menu, HUD hiển thị Vàng, Lương thực, Ranch EXP, nút chuyển cảnh.",P0,3,Chưa bắt đầu,Test tỉ lệ 16:9 (720p / 1080p)
+S1-04,Sprint 1,Tuần 1-2,fat,Thiết kế lai tạo,Vẽ Base Horse Sprite (Modular Layers),"Vẽ ngựa gốc chuẩn trên Aseprite tách các layer: Thân gốc, Bờm/Đuôi, Phụ kiện/Giáp/Cánh để tái sử dụng phát triển ngoại hình.",P0,4,Chưa bắt đầu,Nền tảng cho toàn bộ art ngựa
+S1-05,Sprint 1,Tuần 1-2,fat,Thiết kế lai tạo,Cấu trúc dữ liệu C# Ngựa & 8 Hệ,"Thiết kế class/Resource C#: HorseData, ElementType (8 hệ), RarityTier (5 bậc), chỉ số IVs và bảng Ma trận 8x8 (36 tổ hợp JSON/Resource).",P0,2,Review,Dùng chung cho Breeding & Racing (Đã code tại src/Breeding)
+S1-06,Sprint 1,Tuần 1-2,fat,Thiết kế lai tạo,Thuật toán Lai tạo cơ bản (8x8),"Code logic chọn 2 ngựa bố mẹ (Lv.4+, 100% Health), tính tỷ lệ ra tổ hợp hệ theo ma trận 8x8 và kế thừa IVs.",P1,2,Review,Đã có Unit test console + scene test Godot
+S1-07,Sprint 1,Tuần 1-2,okeko,Thiết kế gameplay,Khởi tạo Project Godot 4 C# & Test Export .exe,"Tạo cấu trúc thư mục, Git repo, hệ thống Save/Load Offline (JSON trong user:// Windows) và test đóng gói file .exe chạy độc lập.",P0,3,Chưa bắt đầu,Test chạy .exe trên máy sạch không cài Godot
+S1-08,Sprint 1,Tuần 1-2,okeko,Thiết kế gameplay,Thiết kế Core Loop & Economy Sheet,"Chốt vòng lặp kinh tế (Vàng, Lương thực, Ranch EXP) điều chỉnh thời gian phù hợp game Offline Desktop.",P1,2,Chưa bắt đầu,Tránh chờ quá lâu như game mobile
+S1-09,Sprint 1,Tuần 1-2,okeko,Thiết kế gameplay,Prototype Đua Drag 1600m (1 làn),"Code prototype cơ chế cốt lõi: canh Rev/Launch Vùng Xanh, 5 nhịp Stride Shift (Early/Perfect/Redline), tiêu hao Stamina.",P0,4,Chưa bắt đầu,Chơi thử cảm giác bấm nhịp
+S2-01,Sprint 2,Tuần 3-4,michael,Giao diện game,Scene bản đồ nông trại,"Thiết kế các nút bấm, phân bố lưới (grid) đặt công trình (chuồng trại, ô đất, nhà chính) và tương tác trên bản đồ nông trại.",P0,4,Chưa bắt đầu,
+S2-02,Sprint 2,Tuần 3-4,michael,Giao diện game,Chi tiết stat của ngựa,"Giao diện hiển thị thông tin chi tiết ngựa: Tên, Level, Hệ và các Chỉ số (Top Speed, Acceleration, Stamina, Reflex).",P0,3,Chưa bắt đầu,
+S2-03,Sprint 2,Tuần 3-4,fat,Lai tạo & Ngoại hình,Vẽ 4 cấp tiến hóa cho 4 hệ khởi đầu,"Phát triển từ Base Horse thành 4 giai đoạn (Foal, Colt, Stallion, Apex) cho 4 hệ khởi đầu (Thảo Nguyên, Sa Mạc, Núi Tuyết, Địa Ngục).",P0,5,Chưa bắt đầu,Tận dụng layer từ Base Horse
+S2-04,Sprint 2,Tuần 3-4,fat,Lai tạo & Ngoại hình,"Logic Cho ăn, Món ưa thích & Tiến hóa","Code logic Feed (+20% EXP nếu đúng nhóm ngựa ưa thích), tăng chỉ số theo Level, tự động đổi sprite ở Lv.5 / Lv.15 / Lv.30.",P0,3,Chưa bắt đầu,
+S2-05,Sprint 2,Tuần 3-4,okeko,Gameplay,Hệ thống đua ngựa Offline 8 lane 5 trường đua,"Xây dựng hệ thống đua ngựa Offline 8 làn (8 lanes) trên 5 trường đua khác nhau (địa hình, hiệu ứng trường đua, xếp hạng & thưởng).",P0,5,Chưa bắt đầu,H. Anh (okeko)
+S2-06,Sprint 2,Tuần 3-4,okeko,Gameplay,Farm vàng và trồng trọt khi Offline (thời gian thực),"Chuồng trại tự farm Vàng và cây trồng phát triển theo thời gian thực (DateTime.UtcNow), tự tính bù sản lượng khi mở lại game offline.",P0,4,Chưa bắt đầu,H. Anh (okeko) - Dùng DateTime.UtcNow
+S3-01,Sprint 3,Tuần 5-6,michael,Giao diện game,HUD Đường đua Drag 1600m (4 làn),"Đồng hồ vòng tua + Vùng Xanh Perfect, thanh tiến độ 0-1600m cho 4 làn, thanh Stamina/Nộ, nút bấm Shift & Skill Làn 1-2.",P0,4,Chưa bắt đầu,Tối ưu đọc nhanh khi đang đua
+S3-02,Sprint 3,Tuần 5-6,michael,Giao diện game,UI Chọn Ải Campaign & Tổng kết đua,"Bản đồ 10 Ải Chiến Dịch (hiển thị sao), màn hình chọn đội 2 ngựa (Làn 1 & Làn 2), màn hình kết quả & thưởng.",P0,3,Chưa bắt đầu,
+S3-03,Sprint 3,Tuần 5-6,fat,Lai tạo & Ngoại hình,Animation Đua cho Base Horse,"Vẽ bộ frame phi nước đại (Gallop), bứt tốc (Boost/Nitro) và kiệt sức (Exhausted) trên Aseprite đồng bộ cho các layer.",P0,4,Chưa bắt đầu,
+S3-04,Sprint 3,Tuần 5-6,fat,Lai tạo & Ngoại hình,Ngoại hình 4 hệ nâng cao & Cân bằng Stats,"Vẽ layer/tiến hóa cho 4 hệ còn lại (Cơ Khí Magepunk, Máy Móc Robotic, Thiên Sứ, Thần Thoại); cân bằng Top Speed, Accel, Stamina, Reflex.",P0,4,Chưa bắt đầu,
+S3-05,Sprint 3,Tuần 5-6,okeko,Gameplay,Đường đua 1600m hoàn chỉnh (4 chặng),"Hoàn thiện 4 làn 2.5D ngang, 4 chặng đua (Launch, Stride Shift, 2v2 Clash, Homestretch), xử lý Kiệt sức (-40% tốc độ).",P0,4,Chưa bắt đầu,Mốc Playable MVP
+S3-06,Sprint 3,Tuần 5-6,okeko,Gameplay,AI Đồng đội (Làn 2) & Đối thủ (Làn 3-4),Code AI chạy làn 2 (cho phép người chơi bấm skill/chuyển điều khiển) và AI đối thủ theo độ khó từ Ải 1 đến Ải 10.,P0,3,Chưa bắt đầu,
+S3-07,Sprint 3,Tuần 5-6,okeko,Gameplay,Hệ thống Tính điểm 2v2 & Mở khóa Ải,"Tính điểm 10-6-3-1 theo thứ hạng, điều kiện thắng ải & đạt 3 sao (1-2 Finish), trả thưởng Vàng/EXP/Đá Gen.",P1,2,Chưa bắt đầu,
+S4-01,Sprint 4,Tuần 7-8,michael,Giao diện game,UI Đồi Lai Tạo & Trại Ấp,"Màn hình chọn Bố/Mẹ, gắn Đá Xúc Tác, xem trước hệ kết quả; UI Trại Ấp đếm giờ và màn hình chúc mừng nở ngựa mới.",P0,3,Chưa bắt đầu,
+S4-02,Sprint 4,Tuần 7-8,michael,Giao diện game,UI Sổ Tay Sưu Tầm (Horsepedia) & Icon Skill,Hiển thị bộ sưu tập 36 tổ hợp giống ngựa (ma trận 8x8 đã sở hữu/chưa mở khóa) và vẽ bộ icon kỹ năng cho đường đua.,P1,4,Chưa bắt đầu,
+S4-03,Sprint 4,Tuần 7-8,fat,Lai tạo & Ngoại hình,Hoàn thiện 36 giống ngựa ma trận 8x8,Ghép layer/palette/hiệu ứng từ Base Horse cho đủ 36 giống (8 thuần + 28 lai Rare/Epic/Legendary/Mythic theo bộ concept trong model/).,P0,5,Chưa bắt đầu,Khớp 36 concept trong D:\Project TM\model
+S4-04,Sprint 4,Tuần 7-8,fat,Lai tạo & Ngoại hình,Tích hợp luồng Lai tạo -> Ấp -> Chuồng,"Code trọn vẹn vòng đời lai tạo, cơ chế Đá Xúc Tác tăng tỷ lệ Epic/Legendary, đưa ngựa non về chuồng tương ứng.",P0,3,Chưa bắt đầu,
+S4-05,Sprint 4,Tuần 7-8,okeko,Gameplay,Xây dựng Skill Framework (Passive/Active/Ult),"Kiến trúc hệ thống kỹ năng theo mốc Lv.5 (Passive), Lv.15 (Active), Lv.30+ (Ultimate Overdrive), cooldown và thanh Nộ.",P0,4,Chưa bắt đầu,
+S4-06,Sprint 4,Tuần 7-8,okeko,Gameplay,Hiện thực hóa Kỹ năng 2v2 theo GDD,"Code các nhóm hiệu ứng: Buff tốc độ/Stamina đồng đội, Debuff làm chậm/đốt Stamina 2 AI, Dịch chuyển 35m, Ngưng đọng thời gian 2.5s.",P0,5,Chưa bắt đầu,Test combo Làn 1 + Làn 2
+S5-01,Sprint 5,Tuần 9-10,michael,Giao diện game,UI Trạm Bio-Mech Clinic & Mini-care,"Giao diện hiển thị 5 loại bệnh, thanh Health & Bond Level; màn hình tương tác vuốt chải lông/đánh bóng giáp/châm dầu.",P0,3,Chưa bắt đầu,
+S5-02,Sprint 5,Tuần 9-10,michael,Giao diện game,UI Nhà Bếp Bào Chế Thuốc,"Giao diện chọn công thức chế 5 loại thuốc từ thảo dược và lương thực, hiển thị tồn kho nguyên liệu.",P1,2,Chưa bắt đầu,
+S5-03,Sprint 5,Tuần 9-10,michael,Giao diện game,UI Điểm Danh 7/28 Ngày & Nhiệm Vụ Ngày,"Popup lịch điểm danh 7 ngày tân thủ / 28 ngày, bảng 5 nhiệm vụ Daily Checklist và banner Giải Đua Chủ Đề ngày.",P1,3,Chưa bắt đầu,
+S5-04,Sprint 5,Tuần 9-10,fat,Lai tạo & Ngoại hình,Vẽ trạng thái bệnh & Icon Thảo dược/Thuốc,"Hiệu ứng trạng thái bệnh cho ngựa (khập khiễng, xì khói đen, đèn cảnh báo quá nhiệt, mờ hào quang) + icon 3 thảo dược & 5 thuốc.",P1,4,Chưa bắt đầu,
+S5-05,Sprint 5,Tuần 9-10,fat,Lai tạo & Ngoại hình,Cân bằng Debuff Bệnh & Bonus Bond Level,Áp dụng phạt chỉ số khi ngựa bệnh lên đường đua và cộng +1% đến +5% tốc độ theo Độ Thân Thiết (Bond Level).,P1,3,Chưa bắt đầu,
+S5-06,Sprint 5,Tuần 9-10,okeko,Gameplay,Cơ chế Phát bệnh & Chữa bệnh Bio-Mech,"Trigger bệnh (đua quá 3 trận, Redline/0% Stamina, thời tiết/vệ sinh chuồng); mini-care giảm 30% thời gian điều trị.",P0,4,Chưa bắt đầu,
+S5-07,Sprint 5,Tuần 9-10,okeko,Gameplay,Nhánh Thảo dược & Chế tạo 5 loại thuốc,"Thêm 3 cây thảo dược (Bạc Hà Sương Giá, Cỏ Móng Sắt, Hoa Thánh Quang) và logic tiêu hao nguyên liệu chế thuốc.",P1,2,Chưa bắt đầu,
+S5-08,Sprint 5,Tuần 9-10,okeko,Gameplay,"Daily Rewards, Checklist & Daily Derby Cup","Logic quà điểm danh 7/28 ngày, 5 nhiệm vụ hàng ngày mở Rương Chủ Trại, Giải Đua Chủ Đề theo thứ (+15% chỉ số) chạy offline.",P1,3,Chưa bắt đầu,
+S6-01,Sprint 6,Tuần 11-12,michael,Giao diện & Phát hành,Polish UI/UX & Hướng dẫn Tân thủ (Tutorial),"Thêm transition mượt, tooltip giải thích chỉ số/hệ, luồng Tutorial ngắn 3 phút đầu cho người chơi mới.",P0,4,Chưa bắt đầu,
+S6-02,Sprint 6,Tuần 11-12,michael,Giao diện & Phát hành,Thiết kế Trang Itch.io & Đa Độ Phân Giải,"Vẽ Cover Art, Banner, quay GIF gameplay, viết mô tả & hướng dẫn tải/chạy .exe; kiểm tra UI Windowed/Fullscreen (720p, 1080p).",P0,3,Chưa bắt đầu,
+S6-03,Sprint 6,Tuần 11-12,fat,Cân bằng & QA Art,QA toàn bộ Sprite/Animation & Cân bằng Kinh tế,"Rà soát lỗi cắt khung/lệch pivot toàn bộ ngựa; tinh chỉnh giá Vàng, Food, tốc độ lên cấp, tỷ lệ lai tạo phù hợp nhịp chơi Offline PC.",P0,4,Chưa bắt đầu,
+S6-04,Sprint 6,Tuần 11-12,fat,Cân bằng & QA Art,Playtest đầy đủ 36 công thức Lai tạo (8x8),"Kiểm tra tất cả 36 giống trong ma trận 8x8, trạng thái tiến hóa và kỹ năng tương ứng không bị lỗi dữ liệu.",P1,3,Chưa bắt đầu,
+S6-05,Sprint 6,Tuần 11-12,okeko,Âm thanh & Release,Tích hợp Âm thanh (BGM & SFX),"Thêm nhạc nền Nông trại/Đường đua, SFX vó ngựa, sang số Perfect, nổ Nitro, thu hoạch, nút bấm & thanh chỉnh âm lượng.",P1,3,Chưa bắt đầu,
+S6-06,Sprint 6,Tuần 11-12,okeko,Âm thanh & Release,"Đóng gói Windows .exe, Fix Bug & Publish Itch.io","Đóng gói bản Windows (.exe + thư mục data/.NET thành .zip), test Save/Load trên máy sạch không cài Godot, fix bug và đăng v1.0 lên itch.io.",P0,5,Chưa bắt đầu,Release v1.0 (.exe)!
+📊 THỐNG KÊ KHỐI LƯỢNG CÔNG VIỆC THEO THÀNH VIÊN & SPRINT (ƯỚC LƯỢNG NGÀY CÔNG),,,,,,,,,
+,,,,,,,,,
+Thành viên,Sprint 1 (Ngày),Sprint 2 (Ngày),Sprint 3 (Ngày),Sprint 4 (Ngày),Sprint 5 (Ngày),Sprint 6 (Ngày),Tổng Ngày Công,Tổng Số Task,Đã Hoàn Thành
+michael,8,7,7,7,8,7,44,14,0
+fat,8,8,8,8,7,7,46,13,0
+okeko,9,9,9,9,9,8,53,15,0
+TỔNG CỘNG,25,24,24,24,24,22,143,42,0
+,,,,,,,,,
+💡 Lưu ý: Mỗi Sprint 2 tuần có khoảng 10 ngày làm việc (hoặc 7–9 ngày tập trung + 1–2 ngày buffer test/fix bug). Khối lượng mỗi người đang cân bằng ~7–9 ngày công/sprint.,,,,,,,,,
+⚠️ RỦI RO KỸ THUẬT & CHECKLIST PHÁT HÀNH ITCH.IO,,,,
+,,,,
+Mã,Rủi ro / Hạng mục,Mức độ,Giải pháp xử lý / Hành động cụ thể,Phụ trách
+R-01,Đóng gói Godot 4 C# sang Windows .exe,Cao (P0),"Test export Windows (.exe) ngay tuần 1 Sprint 1 và thử chạy trên máy Windows sạch không cài Godot/.NET SDK để đảm bảo file .zip đóng gói đủ thư mục data/DLL, không lỗi thiếu runtime.",okeko
+R-02,Quá tải vẽ Art 36 giống (8x8) × 4 cấp,Cao (P0),Bắt buộc thiết kế Base Horse chuẩn tách layer trên Aseprite (Thân gốc + Bờm/Đuôi + Giáp/Cánh + Palette) để tái sử dụng cho toàn bộ 36 biến thể.,fat
+R-03,Mất hoặc lỗi file Save Offline trên PC,Trung bình,"Lưu file JSON vào user:// (%APPDATA%/Godot/...) sau mỗi thao tác quan trọng, kèm cơ chế tự tạo file backup (.bak) phòng khi tắt game đột ngột.",okeko
+R-04,Thời gian chờ quá dài cho Game Offline PC,Trung bình,Rút ngắn thời gian trồng trọt/lai tạo so với game mobile (kết hợp tính bù thời gian offline khi tắt game) để người chơi PC trải nghiệm đủ vòng lặp mượt mà.,okeko & fat
+R-05,Phạm vi PvP Online trong GDD,Thấp,"Với bản v1.0 Offline Desktop (.exe), thay Giải Đua PvP bằng AI Ghost / Giải Đua Ngoại Tuyến để đảm bảo đúng tiến độ 12 tuần.",okeko
+C-01,Checklist Sprint Review (Mỗi 2 tuần),Quy trình,Export 1 bản Windows .exe (.zip) vào cuối mỗi Sprint gửi cho cả 3 thành viên tự chạy test thực tế trước khi mở Sprint mới.,Cả team
+C-02,Checklist Phát hành v1.0 Itch.io (.exe),Phát hành,"File .zip giải nén chạy ngay không lỗi trên máy sạch, hỗ trợ Windowed/Fullscreen (720p/1080p), có hướng dẫn tải/chơi, Cover Art, Banner, GIF đầy đủ trên itch.io.",michael & okeko
